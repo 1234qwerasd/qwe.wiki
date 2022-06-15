@@ -1,0 +1,1 @@
+https://github.com/1234qwerasd/qwe/wiki/qwertyuiop
